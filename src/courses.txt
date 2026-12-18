@@ -1,0 +1,47 @@
+# Sabanci University course catalog
+# Format: code name credits
+
+# Foundation courses (Generation 0 - no prereqs)
+IF100 ComputationalApproaches 3
+MATH101 Calculus1 4
+MATH102 Calculus2 4
+NS101 ScienceOfNature1 3
+NS102 ScienceOfNature2 3
+HIST191 CivilizationStudies1 3
+
+# CS pathway
+CS201 ProgrammingFundamentals 3
+CS204 AdvancedProgramming 3
+CS300 AlgorithmsAndComplexity 3
+CS305 ProgrammingLanguages 3
+CS307 OperatingSystems 3
+CS310 ArtificialIntelligence 3
+CS401 Compilers 3
+CS403 ParallelComputing 3
+CS406 ImageProcessing 3
+CS408 ComputerNetworks 3
+
+# MAT pathway
+MATH201 LinearAlgebra 3
+MATH204 DiscreteMathematics 3
+MATH301 ProbabilityTheory 3
+MATH306 Statistics 3
+
+# EE pathway
+EE204 DigitalCircuits 3
+EE207 ElectricalCircuits 3
+EE301 Microprocessors 3
+EE302 SignalsAndSystems 3
+EE401 ControlTheory 3
+
+# IE pathway
+IE201 IntroductionToOperationsResearch 3
+IE301 SystemsSimulation 3
+IE302 ProductionPlanning 3
+IE401 SupplyChainManagement 3
+
+# NS pathway (Physics/Bio extensions)
+PHYS201 Mechanics 4
+PHYS301 Thermodynamics 4
+BIO201 GeneralBiology 3
+BIO301 Genetics 3
