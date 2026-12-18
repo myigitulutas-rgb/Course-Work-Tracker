@@ -1,0 +1,9 @@
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+build/
+
+# IDE folders
+.vscode/
+.vs/
